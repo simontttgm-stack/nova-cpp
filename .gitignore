@@ -1,0 +1,10 @@
+*.apk
+*.so
+*.jar
+*.idsig
+build_arm64/
+build_arm32/
+.cxx/
+sources/
+nova_apktool/build/
+resources/lib/
