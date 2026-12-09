@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="?attr/novaAccent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Прямой поток"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="?attr/novaTextValue"
+        android:id="@+id/tv_direct_intro"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Эти приложения идут мимо туннеля в любом режиме раздельного туннелирования. Изменения применяются к текущему сеансу."/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:background="?attr/novaCardBackground"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+        <TextView
+            android:textSize="16sp"
+            android:textColor="?attr/novaTextTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Российские приложения мимо туннеля"
+            android:layout_weight="1"/>
+        <Switch
+            android:id="@+id/sw_direct_russian"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="13sp"
+        android:textColor="?attr/novaTextHint"
+        android:id="@+id/tv_direct_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+    <EditText
+        android:textColor="?attr/novaTextTitle"
+        android:textColorHint="?attr/novaTextHint"
+        android:id="@+id/et_direct_search"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Поиск приложений..."
+        android:inputType="text"
+        android:backgroundTint="?attr/novaAccent"/>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+        <TextView
+            android:textSize="14sp"
+            android:textColor="?attr/novaTextTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Системные приложения"
+            android:layout_weight="1"/>
+        <Switch
+            android:id="@+id/sw_direct_show_system"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_direct_apps"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"/>
+</LinearLayout>

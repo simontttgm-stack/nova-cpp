@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="48.0dp" android:width="48.0dp" />
+            <gradient android:startColor="#ff8e7bff" android:endColor="#ff2d2a6b" android:angle="270.0" android:type="linear" />
+            <stroke android:width="1.5dp" android:color="#ffb6aeff" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/ic_widget_next" android:left="13.0dp" android:top="13.0dp" android:right="13.0dp" android:bottom="13.0dp" />
+</layer-list>

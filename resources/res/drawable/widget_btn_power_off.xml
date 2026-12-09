@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size
+                android:height="48dp"
+                android:width="48dp"/>
+            <gradient
+                android:startColor="#ff3a4756"
+                android:endColor="#ff161d26"
+                android:angle="270"
+                android:type="linear"/>
+            <stroke
+                android:width="1.5dp"
+                android:color="#ff8fa8c4"/>
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/ic_widget_power"
+        android:left="12dp"
+        android:top="12dp"
+        android:right="12dp"
+        android:bottom="12dp"/>
+</layer-list>

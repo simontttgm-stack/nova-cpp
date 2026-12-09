@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="16.0dp" android:paddingTop="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?novaCardBackground" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:minHeight="52.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?novaTextTitle" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Логи" android:layout_weight="1.0" />
+        <Switch android:id="@id/sw_logs_enabled" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="?novaCardBackground" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+        <TextView android:textSize="12.0sp" android:textColor="?novaTextHint" android:id="@id/tv_logs_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="Состояние: Выключено" />
+        <RadioGroup android:orientation="horizontal" android:id="@id/rg_logs_level" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:textColor="?novaTextTitle" android:id="@id/rb_logs_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ERROR" android:buttonTint="?novaAccent" />
+            <RadioButton android:textColor="?novaTextTitle" android:id="@id/rb_logs_warn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WARN" android:buttonTint="?novaAccent" />
+            <RadioButton android:textColor="?novaTextTitle" android:id="@id/rb_logs_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="INFO" android:buttonTint="?novaAccent" />
+            <RadioButton android:textColor="?novaTextTitle" android:id="@id/rb_logs_debug" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DEBUG" android:buttonTint="?novaAccent" />
+        </RadioGroup>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="?novaTextTitle" android:gravity="center" android:id="@id/btn_preview_log" android:background="?novaCardBackground" android:layout_width="0.0dp" android:layout_height="48.0dp" android:text="Обновить" android:layout_weight="1.0" />
+        <Space android:layout_width="8.0dp" android:layout_height="1.0dp" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="?novaTextTitle" android:gravity="center" android:id="@id/btn_copy_log" android:background="?novaCardBackground" android:layout_width="0.0dp" android:layout_height="48.0dp" android:text="Скопировать лог" android:layout_weight="1.0" />
+        <Space android:layout_width="8.0dp" android:layout_height="1.0dp" />
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="?novaTextTitle" android:gravity="center" android:id="@id/btn_share_log" android:background="?novaCardBackground" android:layout_width="0.0dp" android:layout_height="48.0dp" android:text="Отправить лог" android:layout_weight="1.0" />
+    </LinearLayout>
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="?novaTextTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="Предпросмотр" />
+    <ScrollView android:background="?novaCardBackground" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <TextView android:textSize="12.0sp" android:textColor="?novaTextHint" android:id="@id/tv_logs_preview" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Логов пока нет" android:textIsSelectable="true" android:fontFamily="monospace" />
+    </ScrollView>
+</LinearLayout>

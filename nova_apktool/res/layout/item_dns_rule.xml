@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:paddingLeft="4.0dp" android:paddingTop="6.0dp" android:paddingRight="4.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_dns_rule_drag" android:padding="6.0dp" android:layout_width="36.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_dns_drag_handle" android:contentDescription="Перетащить правило" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="8.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="?novaAccent" android:id="@id/tv_dns_rule_kind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="58.0dp" android:text="DoH" android:fontFamily="sans-serif-medium" />
+            <TextView android:textSize="15.0sp" android:textColor="?novaTextTitle" android:ellipsize="end" android:id="@id/tv_dns_rule_value" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="https://dns.example.com/dns-query" android:maxLines="2" android:layout_weight="1.0" android:fontFamily="sans-serif" android:layout_marginStart="6.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="11.0sp" android:textColor="?novaTextHint" android:ellipsize="end" android:id="@id/tv_dns_rule_bootstrap" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="bootstrap: 1.1.1.1" android:maxLines="2" android:fontFamily="sans-serif" />
+    </LinearLayout>
+    <androidx.appcompat.widget.SwitchCompat android:id="@id/sw_dns_rule_enabled" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Включить правило" />
+    <ImageView android:id="@id/btn_dns_rule_delete" android:background="?android:selectableItemBackground" android:padding="10.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_dns_rule_delete" android:contentDescription="Удалить правило" android:layout_marginStart="2.0dp" />
+</LinearLayout>

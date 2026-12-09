@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:paddingLeft="16.0dp" android:paddingTop="16.0dp" android:paddingRight="16.0dp" android:paddingBottom="32.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="?novaAccent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MTU туннеля" />
+        <TextView android:textSize="12.0sp" android:textColor="?novaTextHint" android:id="@id/tv_mtu_intro" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Размер пакета внутри туннеля. Меньше — больше пакетов на тот же объём; больше — пакет может не поместиться в канал и пропасть целиком." />
+        <LinearLayout android:orientation="vertical" android:id="@id/card_mtu_control" android:background="?novaCardBackground" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?novaTextTitle" android:id="@id/tv_mtu_scope" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Действует сейчас" android:layout_weight="1.0" />
+                <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="?novaAccent" android:id="@id/tv_mtu_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1280" android:layout_marginStart="12.0dp" />
+            </LinearLayout>
+            <SeekBar android:id="@id/sb_tunnel_mtu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:progressTint="?novaIconTint" android:thumbTint="?novaIconTint" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="11.0sp" android:textColor="?novaTextHint" android:id="@id/tv_mtu_min" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="600" android:layout_weight="1.0" />
+                <TextView android:textSize="11.0sp" android:textColor="?novaTextHint" android:id="@id/tv_mtu_max" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1440" />
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="?novaTextHint" android:id="@id/tv_mtu_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                <EditText android:textSize="15.0sp" android:textColor="?novaTextTitle" android:textColorHint="?novaTextHint" android:id="@id/et_mtu_manual" android:background="?novaFieldBackground" android:paddingLeft="12.0dp" android:paddingTop="10.0dp" android:paddingRight="12.0dp" android:paddingBottom="10.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="Своё значение" android:maxLength="4" android:layout_weight="1.0" android:inputType="number" android:imeOptions="actionDone" />
+                <Button android:textSize="14.0sp" android:id="@id/btn_mtu_apply" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Применить" android:textAllCaps="false" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <Button android:textSize="14.0sp" android:id="@id/btn_mtu_default" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="По умолчанию (1280)" android:textAllCaps="false" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/card_mtu_unsupported" android:background="?novaCardBackground" android:paddingLeft="16.0dp" android:paddingTop="12.0dp" android:paddingRight="16.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="?novaTextTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Где настройка не действует" />
+            <TextView android:textSize="12.0sp" android:textColor="?novaTextHint" android:id="@id/tv_mtu_unsupported" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:text="" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:textColor="?novaTextHint" android:id="@id/tv_mtu_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="" />
+    </LinearLayout>
+</ScrollView>

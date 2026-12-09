@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:paddingLeft="24dp"
+        android:paddingTop="8dp"
+        android:paddingRight="24dp"
+        android:paddingBottom="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="12sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:id="@+id/tv_dns_personal_hint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вставьте ссылку DoH, которую выдала Витрина, например https://ru.dns-ai.ru/…{?dns}. Запросы к ней идут только методом GET. Пока поле пустое, строка не используется; добавляется она, только если сервер ответил на пробный запрос."
+            android:fontFamily="sans-serif"/>
+        <EditText
+            android:id="@+id/et_dns_personal_link"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="https://ru.dns-ai.ru/…{?dns}"
+            android:maxLines="3"
+            android:inputType="textUri"
+            android:fontFamily="sans-serif"
+            android:importantForAutofill="no"/>
+        <TextView
+            android:textSize="12sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:id="@+id/tv_dns_personal_status"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="sans-serif"/>
+    </LinearLayout>
+</ScrollView>

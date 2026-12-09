@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/notification_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_update_base" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_notification_update" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <ImageView android:id="@id/iv_update_glow" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_notification_update_glow" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <ImageView android:id="@id/iv_update_stroke" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_notification_update_stroke" android:scaleType="fitXY" android:importantForAccessibility="no" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="14.0dp" android:paddingEnd="14.0dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/tv_update_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:letterSpacing="0.01" />
+            <TextView android:textSize="12.0sp" android:textColor="#cce6fff0" android:id="@id/tv_update_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="26.0sp" android:textStyle="bold" android:textColor="#ff8cf0b8" android:id="@id/tv_update_chevron" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:layout_marginStart="10.0dp" />
+    </LinearLayout>
+</FrameLayout>

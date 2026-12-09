@@ -1,0 +1,17 @@
+.class public final Lc2;
+.super Ll90;
+.source "r8-map-id-63a2610731944e2ddf16ec4a24e7438e3d997597cd0d0a65e6f2cd5a1edab11e"
+
+
+# instance fields
+.field public a:Z
+
+.field public b:I
+
+.field public c:I
+
+.field public d:Z
+
+.field public e:Z
+
+.field public f:Z

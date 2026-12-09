@@ -1,0 +1,26 @@
+package defpackage;
+
+import android.graphics.Matrix;
+import android.view.View;
+import com.google.android.material.textfield.TextInputLayout;
+
+/* JADX INFO: compiled from: r8-map-id-63a2610731944e2ddf16ec4a24e7438e3d997597cd0d0a65e6f2cd5a1edab11e */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class ap {
+    public static final ThreadLocal a = new ThreadLocal();
+    public static final ThreadLocal b = new ThreadLocal();
+
+    public static void a(TextInputLayout textInputLayout, View view, Matrix matrix) {
+        Object parent = view.getParent();
+        if ((parent instanceof View) && parent != textInputLayout) {
+            View view2 = (View) parent;
+            a(textInputLayout, view2, matrix);
+            matrix.preTranslate(-view2.getScrollX(), -view2.getScrollY());
+        }
+        matrix.preTranslate(view.getLeft(), view.getTop());
+        if (view.getMatrix().isIdentity()) {
+            return;
+        }
+        matrix.preConcat(view.getMatrix());
+    }
+}

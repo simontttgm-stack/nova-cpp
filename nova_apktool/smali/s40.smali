@@ -1,0 +1,43 @@
+.class public interface abstract Ls40;
+.super Ljava/lang/Object;
+.source "r8-map-id-63a2610731944e2ddf16ec4a24e7438e3d997597cd0d0a65e6f2cd5a1edab11e"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# static fields
+.field public static final b:Ljava/lang/String;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    .line 1
+    const/16 v0, 0x24
+
+    .line 2
+    .line 3
+    const/16 v1, 0x2e
+
+    .line 4
+    .line 5
+    const-string v2, "androidx$room$IMultiInstanceInvalidationService"
+
+    .line 6
+    .line 7
+    invoke-virtual {v2, v0, v1}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    sput-object v0, Ls40;->b:Ljava/lang/String;
+
+    .line 12
+    .line 13
+    return-void
+.end method

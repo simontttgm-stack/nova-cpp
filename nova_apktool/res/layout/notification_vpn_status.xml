@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/notification_vpn_root" android:paddingTop="2.0dp" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="0.0dp" android:paddingEnd="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textAppearance="@android:style/TextAppearance.Material.Notification" android:ellipsize="end" android:id="@id/tv_vpn_notification_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:maxLines="2" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp">
+        <ImageView android:id="@id/iv_vpn_notification_action_fill" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_notification_disconnect" android:scaleType="fitXY" android:importantForAccessibility="no" />
+        <ImageView android:id="@id/iv_vpn_notification_action_stroke" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bg_notification_disconnect_stroke" android:scaleType="fitXY" android:importantForAccessibility="no" />
+        <TextView android:textSize="12.0sp" android:textColor="#ffe6fff0" android:id="@id/btn_vpn_notification_action" android:paddingTop="6.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Отключить" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" />
+    </FrameLayout>
+</LinearLayout>

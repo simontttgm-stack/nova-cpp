@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size
+                android:height="48dp"
+                android:width="48dp"/>
+            <gradient
+                android:startColor="#ff8e7bff"
+                android:endColor="#ff2d2a6b"
+                android:angle="270"
+                android:type="linear"/>
+            <stroke
+                android:width="1.5dp"
+                android:color="#ffb6aeff"/>
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/ic_widget_next"
+        android:left="13dp"
+        android:top="13dp"
+        android:right="13dp"
+        android:bottom="13dp"/>
+</layer-list>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="22.0dp" android:paddingStart="4.0dp" android:paddingEnd="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="11.0sp" android:textColor="#b9c4d6" android:gravity="center" android:id="@id/tv_nova_mark" android:layout_width="12.0dp" android:layout_height="wrap_content" android:maxLines="1" />
+    <TextView android:textSize="11.0sp" android:textColor="#b9c4d6" android:id="@id/tv_nova_num" android:layout_width="36.0dp" android:layout_height="wrap_content" android:maxLines="1" />
+    <TextView android:textSize="11.0sp" android:textColor="#b9c4d6" android:id="@id/tv_nova_proto" android:layout_width="62.0dp" android:layout_height="wrap_content" android:maxLines="1" />
+    <TextView android:textSize="11.0sp" android:textColor="#b9c4d6" android:ellipsize="middle" android:id="@id/tv_nova_addr" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_weight="1.0" />
+    <TextView android:textSize="11.0sp" android:textColor="#b9c4d6" android:gravity="end" android:id="@id/tv_nova_ping" android:layout_width="52.0dp" android:layout_height="wrap_content" android:maxLines="1" />
+</LinearLayout>
